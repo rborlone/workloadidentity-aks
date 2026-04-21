@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: azuredb-app-svc
+  namespace: azuredb-app
+  labels:
+    app: azuredb-app
+spec:
+  type: LoadBalancer
+  selector:
+    app: azuredb-app
+  ports:
+  - name: http
+    port: 80
+    targetPort: http
+    protocol: TCP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

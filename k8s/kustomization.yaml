@@ -1,0 +1,28 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: azuredb-app
+
+resources:
+- namespace.yaml
+- configmap.yaml
+- serviceaccount.yaml
+- deployment.yaml
+- service.yaml
+- hpa.yaml
+- network-policy.yaml
+
+images:
+- name: azuredbappcr.azurecr.io/azuredb-app
+  newTag: latest
+
+replicas:
+- name: azuredb-app
+  count: 2
+
+commonLabels:
+  app: azuredb-app
+  managed-by: kustomize
+
+commonAnnotations:
+  description: "Azure SQL Database .NET App"

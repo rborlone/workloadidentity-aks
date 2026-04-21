@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(kubectl apply *)",
+      "Bash(az aks *)",
+      "Bash(xargs -I {} bash -c 'az network public-ip show --ids \"$1\" --query ipAddress -o tsv' _ {})"
+    ]
+  }
+}

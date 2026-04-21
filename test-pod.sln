@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureDbApp", "AzureDbApp.csproj", "{E439D931-2938-A26C-0FB7-A249F88DCDC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E439D931-2938-A26C-0FB7-A249F88DCDC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E439D931-2938-A26C-0FB7-A249F88DCDC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E439D931-2938-A26C-0FB7-A249F88DCDC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E439D931-2938-A26C-0FB7-A249F88DCDC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6C5F3A6-A120-4657-965E-941A290C4012}
+	EndGlobalSection
+EndGlobal

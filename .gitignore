@@ -1,0 +1,29 @@
+## Artifacts
+bin/
+obj/
+.vs/
+.vscode/
+*.swp
+*.swo
+
+## Files
+.env
+.env.local
+.env.*.local
+*.user
+*.suo
+*.db
+
+## VS Code
+.vscode/
+*.code-workspace
+
+## macOS
+.DS_Store
+
+## npm
+node_modules/
+package-lock.json
+
+## Docker
+.docker/

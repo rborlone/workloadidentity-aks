@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      # Configurar según tu Azure SQL Server
+      AZURE_SQL_SERVER: "tu-servidor.database.windows.net"
+      AZURE_SQL_DATABASE: "tu-base-datos"
+
+      # Para Managed Identity en Azure Container Instances/AKS, usa la identidad del recurso
+      # Para desarrollo local, asegúrate de tener:
+      # - Azure CLI logueado: az login
+      # - O variables de entorno con credenciales
+
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
